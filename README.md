@@ -31,6 +31,10 @@ An AI coding agent that lives in your terminal. Describe what you want in plain 
 [![Terminal](https://img.shields.io/badge/Terminal-222222?style=flat&logo=windows-terminal&logoColor=white)](https://en.wikipedia.org/wiki/Command-line_interface)
 [![AI Coding Agent](https://img.shields.io/badge/AI-Coding%20Agent-6A5ACD?style=flat)](https://github.com/amrhasanain/duckpilot)
 [![Apache 2.0](https://img.shields.io/badge/License-Apache--2.0-blue?style=flat)](https://github.com/amrhasanain/duckpilot/blob/main/LICENSE)
+[![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)](https://www.linux.org/)
+[![macOS](https://img.shields.io/badge/macOS-000000?style=flat&logo=apple&logoColor=white)](https://www.apple.com/macos/)
+[![CLI](https://img.shields.io/badge/CLI-334155?style=flat&logo=windowsterminal&logoColor=white)](https://github.com/amrhasanain/Githubdeployer)
 
 ---
 
