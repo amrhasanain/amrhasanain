@@ -8,15 +8,7 @@ I'm a developer interested in building developer tools, CLI tools, automation, A
 [![AI Automation](https://img.shields.io/badge/AI%20Automation-6D28D9?style=flat&logo=openai&logoColor=white)](https://github.com/amrhasanain)
 [![Systems](https://img.shields.io/badge/Systems-1D4ED8?style=flat&logo=linux&logoColor=white)](https://github.com/amrhasanain)
 
-## 🛠️ Languages
 
-[![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)](https://isocpp.org/)
-
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
-
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
-
----
 
 ## 🚀 Featured Projects
 
