@@ -8,7 +8,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&height=45&lines=Building+developer+tools;Creating+command-line+applications;Working+on+automation+and+AI+tools;Compatitive+Programmer"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&height=45&lines=Building+developer+tools;Creating+command-line+applications;Working+on+automation+and+AI+tools;Compatitive+Programmer;Problem+Solver"
     alt="Building developer tools, CLI apps, and automation"
   />
 </p>
