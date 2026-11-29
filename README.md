@@ -27,7 +27,7 @@ I enjoy building practical software that makes a developer’s workflow simpler.
 ### 🧰 Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,python,nodejs,git,github,windows,vscode&theme=dark" alt="C++, Rust, Python, Node.js, Git, GitHub, Windows, VS Code" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,nodejs,git,github,windows,vscode&theme=dark" alt="C++, Python, Node.js, Git, GitHub, Windows, VS Code" />
 </p>
 
 ### ✨ Featured Projects
@@ -39,7 +39,7 @@ I enjoy building practical software that makes a developer’s workflow simpler.
       <p align="center">An AI coding agent that works directly in your terminal.</p>
       <p align="center">
         <a href="https://github.com/amrhasanain/duckpilot">
-          <img src="https://img.shields.io/badge/Explore%20DuckPilot-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore DuckPilot" />
+          <img src="https://img.shields.io/badge/Explore%20DuckPilot-2563EB?style=flat&logo=github&logoColor=white" alt="Explore DuckPilot" />
         </a>
       </p>
     </td>
@@ -48,7 +48,7 @@ I enjoy building practical software that makes a developer’s workflow simpler.
       <p align="center">Create video captions in Arabic or English, with multiple styles.</p>
       <p align="center">
         <a href="https://github.com/amrhasanain/vibecap">
-          <img src="https://img.shields.io/badge/Explore%20VibeCap-DB2777?style=for-the-badge&logo=github&logoColor=white" alt="Explore VibeCap" />
+          <img src="https://img.shields.io/badge/Explore%20VibeCap-DB2777?style=flat&logo=github&logoColor=white" alt="Explore VibeCap" />
         </a>
       </p>
     </td>
@@ -59,7 +59,16 @@ I enjoy building practical software that makes a developer’s workflow simpler.
       <p align="center">Publish projects to GitHub with a single command.</p>
       <p align="center">
         <a href="https://github.com/amrhasanain/Githubdeployer">
-          <img src="https://img.shields.io/badge/Explore%20Githubdeployer-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Explore Githubdeployer" />
+          <img src="https://img.shields.io/badge/Explore%20Githubdeployer-0F766E?style=flat&logo=github&logoColor=white" alt="Explore Githubdeployer" />
+        </a>
+      </p>
+    </td>
+    <td width="50%">
+      <h3 align="center">🖥️ Export</h3>
+      <p align="center">A Windows command-line tool for creating custom aliases to launch programs.</p>
+      <p align="center">
+        <a href="https://github.com/amrhasanain/export">
+          <img src="https://img.shields.io/badge/Explore%20Export-475569?style=flat&logo=github&logoColor=white" alt="Explore Export" />
         </a>
       </p>
     </td>
@@ -70,7 +79,7 @@ I enjoy building practical software that makes a developer’s workflow simpler.
 
 <p>
   <a href="https://github.com/amrhasanain">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white" alt="Follow on GitHub" />
   </a>
 </p>
 
