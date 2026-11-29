@@ -1,102 +1,79 @@
-# Hey, I'm Amr Hasanain 👋
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1D4ED8,100:06B6D4&height=220&section=header&text=Amr%20Hasanain&fontSize=52&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Developer%20Tools%20%E2%80%A2%20CLI%20%E2%80%A2%20Automation&descSize=17&descAlignY=60"
+    width="100%"
+    alt="Amr Hasanain — Developer Tools, CLI, Automation"
+  />
+</p>
 
-I'm a developer interested in building developer tools, CLI tools, automation, AI automation, and systems.
-
-[![Developer Tools](https://img.shields.io/badge/Developer%20Tools-222222?style=flat&logo=github&logoColor=white)](https://github.com/amrhasanain)
-[![CLI Tools](https://img.shields.io/badge/CLI%20Tools-334155?style=flat&logo=windowsterminal&logoColor=white)](https://github.com/amrhasanain)
-[![Automation](https://img.shields.io/badge/Automation-0F766E?style=flat&logo=githubactions&logoColor=white)](https://github.com/amrhasanain)
-[![AI Automation](https://img.shields.io/badge/AI%20Automation-6D28D9?style=flat&logo=openai&logoColor=white)](https://github.com/amrhasanain)
-[![Systems](https://img.shields.io/badge/Systems-1D4ED8?style=flat&logo=linux&logoColor=white)](https://github.com/amrhasanain)
-
-
-
-## 🚀 Featured Projects
-
-### DuckPilot
-
-[![DuckPilot](https://img.shields.io/badge/DuckPilot-2563EB?style=flat&logo=github&logoColor=white)](https://github.com/amrhasanain/duckpilot)
-
-An AI coding agent that lives in your terminal. Describe what you want in plain language, and it reads your files, writes and edits code, and runs commands to verify the result, asking for your permission before anything risky. Powered by Groq for fast replies.
-
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
-[![Groq](https://img.shields.io/badge/Groq-F55036?style=flat)](https://groq.com/)
-[![Terminal](https://img.shields.io/badge/Terminal-222222?style=flat&logo=windows-terminal&logoColor=white)](https://en.wikipedia.org/wiki/Command-line_interface)
-[![AI Coding Agent](https://img.shields.io/badge/AI-Coding%20Agent-6A5ACD?style=flat)](https://github.com/amrhasanain/duckpilot)
-[![Apache 2.0](https://img.shields.io/badge/License-Apache--2.0-blue?style=flat)](https://github.com/amrhasanain/duckpilot/blob/main/LICENSE)
-[![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
-[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)](https://www.linux.org/)
-[![macOS](https://img.shields.io/badge/macOS-000000?style=flat&logo=apple&logoColor=white)](https://www.apple.com/macos/)
-[![CLI](https://img.shields.io/badge/CLI-334155?style=flat&logo=windowsterminal&logoColor=white)](https://github.com/amrhasanain/Githubdeployer)
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&height=45&lines=Building+developer+tools;Creating+command-line+applications;Working+on+automation+and+AI+tools"
+    alt="Building developer tools, CLI apps, and automation"
+  />
+</p>
 
 ---
 
-### Export
+### 👋 About Me
 
-[![Export](https://img.shields.io/badge/Export-7C3AED?style=flat&logo=github&logoColor=white)](https://github.com/amrhasanain/export)
+I enjoy building practical software that makes a developer’s workflow simpler.
 
-A lightweight Windows command-line tool for creating custom command aliases to launch programs by name. Built with C++.
+- 🛠️ I build command-line tools, developer tools, and automation.
+- 🤖 I’m exploring AI-powered applications and systems programming.
+- 🚀 I like turning ideas into small, useful projects.
+- 💻 I'm a Competitive Programmer at `Codeforces`.
 
-[![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)](https://isocpp.org/)
-[![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
-[![CLI](https://img.shields.io/badge/CLI-334155?style=flat&logo=windowsterminal&logoColor=white)](https://github.com/amrhasanain/export)
+### 🧰 Tech Stack
 
----
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,python,nodejs,git,github,windows,vscode&theme=dark" alt="C++, Rust, Python, Node.js, Git, GitHub, Windows, VS Code" />
+</p>
 
-### Githubdeployer
+### ✨ Featured Projects
 
-[![Githubdeployer](https://img.shields.io/badge/Githubdeployer-0F766E?style=flat&logo=github&logoColor=white)](https://github.com/amrhasanain/Githubdeployer)
+<table>
+  <tr>
+    <td width="50%">
+      <h3 align="center">🦆 DuckPilot</h3>
+      <p align="center">An AI coding agent that works directly in your terminal.</p>
+      <p align="center">
+        <a href="https://github.com/amrhasanain/duckpilot">
+          <img src="https://img.shields.io/badge/Explore%20DuckPilot-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore DuckPilot" />
+        </a>
+      </p>
+    </td>
+    <td width="50%">
+      <h3 align="center">🎬 VibeCap</h3>
+      <p align="center">Create video captions in Arabic or English, with multiple styles.</p>
+      <p align="center">
+        <a href="https://github.com/amrhasanain/vibecap">
+          <img src="https://img.shields.io/badge/Explore%20VibeCap-DB2777?style=for-the-badge&logo=github&logoColor=white" alt="Explore VibeCap" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3 align="center">⚡ Githubdeployer</h3>
+      <p align="center">Publish projects to GitHub with a single command.</p>
+      <p align="center">
+        <a href="https://github.com/amrhasanain/Githubdeployer">
+          <img src="https://img.shields.io/badge/Explore%20Githubdeployer-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Explore Githubdeployer" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-A lightweight auto GitHub deployer built with C++. Publish your project to a GitHub repo with a single command (`ghdeployer publish`). Available for Windows, Linux, and macOS.
+### 🤝 Find Me
 
-[![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)](https://isocpp.org/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/)
-[![CLI](https://img.shields.io/badge/CLI-334155?style=flat&logo=windowsterminal&logoColor=white)](https://github.com/amrhasanain/Githubdeployer)
-[![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
-[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)](https://www.linux.org/)
-[![macOS](https://img.shields.io/badge/macOS-000000?style=flat&logo=apple&logoColor=white)](https://www.apple.com/macos/)
+<p>
+  <a href="https://github.com/amrhasanain">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
+  </a>
+</p>
 
----
-
-### ObjectiveRust
-
-[![ObjectiveRust](https://img.shields.io/badge/ObjectiveRust-DB6D28?style=flat&logo=github&logoColor=white)](https://github.com/amrhasanain/objrust)
-
-Write Rust with classes. ObjectiveRust translates class-style declarations in `.orst` files into regular Rust structs and `impl` blocks, and the `objrust` command can compile and run the result. Comes with a VS Code extension for syntax highlighting.
-
-[![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)](https://www.rust-lang.org/)
-[![Compiler](https://img.shields.io/badge/Compiler-475569?style=flat)](https://github.com/amrhasanain/objrust)
-[![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
-[![Syntax Highlighting](https://img.shields.io/badge/Syntax%20Highlighting-6D28D9?style=flat)](https://github.com/amrhasanain/objrust)
-
----
-
-### VibeCap
-
-[![VibeCap](https://img.shields.io/badge/VibeCap-DB2777?style=flat&logo=github&logoColor=white)](https://github.com/amrhasanain/vibecap)
-
-A free, open-source auto caption maker. It transcribes your video with Groq Whisper, then uses FFmpeg to render the captions onto it. Supports multiple caption styles (classic, YouTube, TikTok, karaoke, neon, minimal), Arabic and English, and SRT-only export.
-
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
-[![Groq Whisper](https://img.shields.io/badge/Groq%20Whisper-F55036?style=flat)](https://groq.com/)
-[![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat&logo=ffmpeg&logoColor=white)](https://ffmpeg.org/)
-[![Arabic](https://img.shields.io/badge/Arabic-16A34A?style=flat)](https://github.com/amrhasanain/vibecap)
-[![English](https://img.shields.io/badge/English-2563EB?style=flat)](https://github.com/amrhasanain/vibecap)
-[![SRT Export](https://img.shields.io/badge/SRT%20Export-475569?style=flat)](https://github.com/amrhasanain/vibecap)
-
-## 🧩 More Projects
-
-[![C++ Projects](https://img.shields.io/badge/C%2B%2B%20Projects-00599C?style=flat&logo=cplusplus&logoColor=white)](https://github.com/amrhasanain/cpp-projects)
-
-A collection of my C++ projects. Check them out on GitHub.
-
-## 🌱 Currently Learning
-
-![Reliable CLI Tools](https://img.shields.io/badge/Reliable%20CLI%20Tools-334155?style=flat&logo=windowsterminal&logoColor=white)
-
-![AI Automation](https://img.shields.io/badge/AI%20Automation-6D28D9?style=flat&logo=openai&logoColor=white)
-
-![Systems Programming](https://img.shields.io/badge/Systems%20Programming-1D4ED8?style=flat&logo=linux&logoColor=white)
-
-## 🤝 Connect with Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-@amrhasanain-181717?style=flat&logo=github&logoColor=white)](https://github.com/amrhasanain)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:1D4ED8,100:111827&height=120&section=footer" width="100%" alt="" />
+</p>
