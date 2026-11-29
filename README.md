@@ -77,9 +77,16 @@ I enjoy building practical software that makes a developer’s workflow simpler.
 
 ### 🤝 Find Me
 
+
 <p>
   <a href="https://github.com/amrhasanain">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white" alt="Follow on GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
+  </a><br />
+  <a href="https://codeforces.com/profile/amrhasanain">
+    <img src="https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=flat&logo=codeforces&logoColor=white" alt="Codeforces" />
+  </a><br />
+  <a href="https://www.youtube.com/@AzhariProgrammer">
+    <img src="https://img.shields.io/badge/YouTube-Channel-FF0000?style=flat&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
 </p>
 
