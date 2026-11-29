@@ -22,7 +22,7 @@ I enjoy building practical software that makes a developer’s workflow simpler.
 - 🛠️ I build command-line tools, developer tools, and automation.
 - 🤖 I’m exploring AI-powered applications and systems programming.
 - 🚀 I like turning ideas into small, useful projects.
-- 💻 I'm a Competitive Programmer at `Codeforces`.
+- 💻 I'm a Competitive Programmer and Problem Solver at `Codeforces`.
 
 ### 🧰 Tech Stack
 
