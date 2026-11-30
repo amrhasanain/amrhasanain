@@ -17,8 +17,6 @@
 
 ### 👋 About Me
 
-I enjoy building practical software that makes a developer’s workflow simpler.
-
 - 🛠️ I build command-line tools, developer tools, and automation.
 - 🤖 I’m exploring AI-powered applications and systems programming.
 - 🚀 I like turning ideas into small, useful projects.
