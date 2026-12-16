@@ -48,6 +48,10 @@
   <img src="https://img.shields.io/badge/4%2C979-Lines%20of%20Code-7C3AED?style=flat" alt="4,979 lines of code" />
   <img src="https://img.shields.io/badge/Python%20%7C%20Flask-3776AB?style=flat&logo=flask&logoColor=white" alt="Python and Flask" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Judge0-2F855A?style=flat" alt="Judge0" />
   <img src="https://img.shields.io/badge/Railway-Deployed-0B0D0E?style=flat&logo=railway&logoColor=white" alt="Deployed on Railway" />
 </p>
 
