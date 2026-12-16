@@ -25,10 +25,41 @@
 ### 🧰 Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,python,nodejs,git,github,windows,vscode&theme=dark" alt="C++, Python, Node.js, Git, GitHub, Windows, VS Code" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,nodejs,html,css,js,git,github,windows,vscode&theme=dark" alt="C++, Python, Node.js, HTML, CSS, JavaScript, Git, GitHub, Windows, VS Code" />
 </p>
 
 ### ✨ Featured Projects
+
+<p align="center">
+  <a href="https://github.com/amrhasanain/ARPACode-Hub">
+    <img src="https://img.shields.io/badge/ARPACode-Largest%20Project-2563EB?style=flat&logo=github&logoColor=white" alt="ARPACode — Largest Project" />
+  </a>
+</p>
+
+<h2 align="center">🏆 ARPACode</h2>
+
+<p align="center">
+  My largest project so far: a coding practice platform where users solve problems,
+  submit Python or C++ solutions, and join programming contests.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/47-Source%20Files-0D9488?style=flat" alt="47 source files" />
+  <img src="https://img.shields.io/badge/4%2C979-Lines%20of%20Code-7C3AED?style=flat" alt="4,979 lines of code" />
+  <img src="https://img.shields.io/badge/Python%20%7C%20Flask-3776AB?style=flat&logo=flask&logoColor=white" alt="Python and Flask" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Railway-Deployed-0B0D0E?style=flat&logo=railway&logoColor=white" alt="Deployed on Railway" />
+</p>
+
+<p align="center">
+  <a href="https://arpacode.up.railway.app/home">
+    <img src="https://img.shields.io/badge/Visit%20Live%20Website-Visit%20ARPACode-06B6D4?style=flat" alt="Visit ARPACode" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/amrhasanain/ARPACode-Hub">
+    <img src="https://img.shields.io/badge/View%20Source-GitHub-181717?style=flat&logo=github&logoColor=white" alt="View ARPACode on GitHub" />
+  </a>
+</p>
 
 <table>
   <tr>
@@ -74,7 +105,6 @@
 </table>
 
 ### 🤝 Find Me
-
 
 <p>
   <a href="https://github.com/amrhasanain">
