@@ -44,16 +44,50 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/47-Source%20Files-0D9488?style=flat" alt="47 source files" />
-  <img src="https://img.shields.io/badge/4%2C979-Lines%20of%20Code-7C3AED?style=flat" alt="4,979 lines of code" />
-  <img src="https://img.shields.io/badge/Python%20%7C%20Flask-3776AB?style=flat&logo=flask&logoColor=white" alt="Python and Flask" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Judge0-2F855A?style=flat" alt="Judge0" />
-  <img src="https://img.shields.io/badge/Railway-Deployed-0B0D0E?style=flat&logo=railway&logoColor=white" alt="Deployed on Railway" />
+  <a href="https://github.com/amrhasanain/ARPACode-Hub">
+    <img src="https://img.shields.io/badge/47-Source%20Files-0D9488?style=flat" alt="47 source files" />
+  </a>
+  <a href="https://github.com/amrhasanain/ARPACode-Hub">
+    <img src="https://img.shields.io/badge/4%2C979-Lines%20of%20Code-7C3AED?style=flat" alt="4,979 lines of code" />
+  </a>
+  <a href="https://www.python.org/">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
+  </a>
+  <a href="https://flask.palletsprojects.com/">
+    <img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" alt="Flask" />
+  </a>
+  <a href="https://www.postgresql.org/">
+    <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  </a>
+  <a href="https://neon.tech/">
+    <img src="https://img.shields.io/badge/Neon-PostgreSQL-00E599?style=flat&logo=neon&logoColor=black" alt="Neon PostgreSQL" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+    <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
+    <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+    <img src="https://img.shields.io/badge/Vanilla_JS-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="Vanilla JavaScript" />
+  </a>
+  <a href="https://judge0.com/">
+    <img src="https://img.shields.io/badge/Judge0-2F855A?style=flat" alt="Judge0" />
+  </a>
+  <a href="https://isocpp.org/">
+    <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white" alt="C++" />
+  </a>
+  <a href="https://www.psycopg.org/">
+    <img src="https://img.shields.io/badge/psycopg-336791?style=flat&logo=postgresql&logoColor=white" alt="psycopg" />
+  </a>
+  <a href="https://commonmark.org/">
+    <img src="https://img.shields.io/badge/Markdown-000000?style=flat&logo=markdown&logoColor=white" alt="Markdown" />
+  </a>
+  <a href="https://arpacode.up.railway.app/home">
+    <img src="https://img.shields.io/badge/Deployed_on-Railway-0B0D0E?style=flat&logo=railway&logoColor=white" alt="Deployed on Railway" />
+  </a>
 </p>
+
 
 <p align="center">
   <a href="https://arpacode.up.railway.app/home">
